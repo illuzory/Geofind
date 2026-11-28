@@ -23,7 +23,10 @@ SITE_COLUMNS = [
     "address",
     "is_demo",
 ]
-SERVICE_TYPES = {"standard": "Общий SLA", "approval_required": "Выезд по согласованию"}
+SERVICE_TYPES = {
+    "standard": "Стандартная площадка",
+    "approval_required": "Выезд по согласованию",
+}
 MAX_ROWS = 50000
 
 
@@ -51,6 +54,7 @@ def _locations(df, label):
         columns=[
             "service_id",
             "service",
+            "distance_m",
             "drive_seconds",
             "total_seconds",
             "status",

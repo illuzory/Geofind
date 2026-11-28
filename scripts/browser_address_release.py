@@ -49,8 +49,9 @@ def run(port, backend):
 
         def metric(name):
             return (
-                page.get_by_test_id("stMetric")
-                .filter(has_text=name)
+                page.get_by_test_id("stMetricLabel")
+                .filter(has_text=re.compile("^" + re.escape(name) + "$"))
+                .locator("..")
                 .get_by_test_id("stMetricValue")
             )
 

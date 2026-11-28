@@ -70,7 +70,7 @@ class ImportStore:
                 "CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)"
             )
 
-    def apply(self, content, filename, expected_current=None):
+    def apply(self, content, filename, expected_current=None, *, initialize=False):
         # Validate before opening a write transaction; invalid data never become active.
         parsed = read_workbook(content)
         with sqlite3.connect(self.path) as db:
@@ -79,6 +79,8 @@ class ImportStore:
                 "SELECT value FROM settings WHERE key='active'"
             ).fetchone()
             current = active[0] if active else None
+            if initialize and current is not None:
+                return current
             if expected_current is not None and current != expected_current:
                 raise ValueError(
                     "Набор данных уже изменён в другой сессии. Обновите страницу и повторите импорт."
@@ -114,15 +116,27 @@ class ImportStore:
             {"id": row[0], "filename": row[1], "created_at": row[2]} for row in rows
         ]
 
-    def activate(self, version):
+    def activate(self, version, expected_current=None):
         with sqlite3.connect(self.path) as db:
-            if not db.execute(
-                "SELECT 1 FROM versions WHERE id=?", (version,)
-            ).fetchone():
+            db.execute("BEGIN IMMEDIATE")
+            active = db.execute(
+                "SELECT value FROM settings WHERE key='active'"
+            ).fetchone()
+            if expected_current is not None and (
+                not active or active[0] != expected_current
+            ):
+                raise ValueError(
+                    "Набор данных уже изменён в другой сессии. Обновите из хранилища."
+                )
+            row = db.execute(
+                "SELECT content FROM versions WHERE id=?", (version,)
+            ).fetchone()
+            if row is None:
                 raise ValueError("Версия не найдена")
             db.execute(
                 "INSERT OR REPLACE INTO settings VALUES ('active',?)", (version,)
             )
+        return bytes(row[0])
 
 
 def display_time(value):

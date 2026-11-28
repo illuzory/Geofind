@@ -36,6 +36,8 @@ def test_no_service_and_invalid_thresholds_are_handled():
 def test_configured_osrm_waits_for_click_and_limits_public_grid(monkeypatch):
     import requests
 
+    monkeypatch.setenv("GEOFIND_NETWORK_MODE", "connected")
+    monkeypatch.setenv("GEOFIND_ALLOW_PUBLIC_DEMO_SERVICES", "1")
     monkeypatch.setenv("OSRM_URL", "https://router.project-osrm.org")
     monkeypatch.setenv("OSRM_CACHE_NAMESPACE", "unit-test-observation")
 

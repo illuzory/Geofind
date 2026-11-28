@@ -18,6 +18,8 @@ from urllib.parse import urlparse
 
 import requests
 
+from .network import ServiceSession, is_internal
+
 ADDRESS_LABELS = {
     "verified": "Адрес и координаты согласованы с OSM",
     "coordinate_mismatch": "Координаты не соответствуют адресу",
@@ -232,10 +234,13 @@ class AddressChecker:
         reference_path=None,
         url="https://nominatim.openstreetmap.org",
         session=None,
+        *,
+        confined=False,
     ):
         parsed = urlparse(url)
         if parsed.scheme != "https" and not (
-            parsed.scheme == "http" and parsed.hostname in ("localhost", "127.0.0.1")
+            parsed.scheme == "http"
+            and (is_internal(parsed.hostname) or parsed.hostname == "localhost")
         ):
             raise ValueError("Удалённый геокодер должен использовать HTTPS")
         if (
@@ -248,7 +253,7 @@ class AddressChecker:
             raise ValueError("Некорректный GEOCODER_URL")
         self.url = url.rstrip("/")
         self.public = parsed.hostname == "nominatim.openstreetmap.org"
-        self.session = session or requests.Session()
+        self.session = session or (ServiceSession() if confined else requests.Session())
         self.cache_path = Path(cache_path)
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
         with sqlite3.connect(self.cache_path) as db:
@@ -295,9 +300,7 @@ class AddressChecker:
         key = query_key(row)
         cached = None if force_refresh else self._cached(key)
         reference = (
-            None
-            if force_refresh or self.url != "https://nominatim.openstreetmap.org"
-            else self.reference.get("responses", {}).get(key)
+            None if force_refresh else self.reference.get("responses", {}).get(key)
         )
         if cached:
             candidates, checked_at = cached
@@ -311,7 +314,7 @@ class AddressChecker:
                 **basic,
                 "status": "not_checked",
                 "label": ADDRESS_LABELS["not_checked"],
-                "reason": "Адреса нет в сохранённых ответах; включите онлайн-проверку",
+                "reason": "Адреса нет в сохранённых ответах; для проверки нужен настроенный геокодер",
             }
         else:
             if self.public:

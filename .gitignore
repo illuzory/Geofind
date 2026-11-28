@@ -7,3 +7,5 @@ artifacts/
 data/equipment_inventory_mvp.xlsx
 data/private/
 .streamlit/secrets.toml
+.env
+.env.*

@@ -51,7 +51,9 @@ def run(port, executable, mode="demo"):
                 "button", name="Рассчитать дорожный сценарий", exact=True
             ).click()
         expect(page.get_by_text("3 из 4", exact=True)).to_be_visible(timeout=30000)
-        frame = page.frame_locator('iframe[title="Карта площадок и зон доезда"]')
+        map_iframe = page.locator('iframe[title="Карта площадок и зон доезда"]')
+        map_iframe.scroll_into_view_if_needed()
+        frame = map_iframe.content_frame
         expect(frame.locator(".leaflet-container")).to_be_visible(timeout=10000)
         expect(frame.locator("canvas")).to_have_count(1)
         expect(frame.locator(".service-dot")).to_have_count(1)
