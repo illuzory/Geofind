@@ -22,6 +22,8 @@ from shapely.ops import unary_union
 from shapely.strtree import STRtree
 from urllib3.util.retry import Retry
 
+from .network import ServiceSession, is_internal
+
 TO_METRIC = Transformer.from_crs(4326, 32641, always_xy=True).transform
 TO_WGS = Transformer.from_crs(32641, 4326, always_xy=True).transform
 
@@ -34,6 +36,7 @@ class RoutingError(RuntimeError):
 class Travel:
     seconds: float | None
     state: str = "ok"
+    distance_m: float | None = None
 
 
 @dataclass
@@ -71,7 +74,9 @@ class OSRMRouter:
     _public_lock = threading.Lock()
     _public_last_request = 0.0
 
-    def __init__(self, url, version, cache_path, max_snap_m=3000, session=None):
+    def __init__(
+        self, url, version, cache_path, max_snap_m=3000, session=None, *, confined=False
+    ):
         parsed = urlparse(url)
         if (
             parsed.scheme not in ("http", "https")
@@ -82,10 +87,15 @@ class OSRMRouter:
             or parsed.fragment
         ):
             raise RoutingError("Некорректный OSRM_URL")
-        if parsed.scheme == "http" and parsed.hostname not in (
-            "localhost",
-            "127.0.0.1",
-            "::1",
+        if (
+            parsed.scheme == "http"
+            and not is_internal(parsed.hostname)
+            and parsed.hostname
+            not in (
+                "localhost",
+                "127.0.0.1",
+                "::1",
+            )
         ):
             raise RoutingError("Для удалённого OSRM используйте HTTPS")
         if not version.strip():
@@ -97,7 +107,7 @@ class OSRMRouter:
         self.version = version
         self.max_snap_m = max_snap_m
         self.cache = DiskCache(cache_path)
-        self.session = session or requests.Session()
+        self.session = session or (ServiceSession() if confined else requests.Session())
         if session is None:
             retry = Retry(
                 total=0 if self.public_demo else 2,
@@ -108,7 +118,7 @@ class OSRMRouter:
             self.session.mount("https://", HTTPAdapter(max_retries=retry))
             self.session.mount("http://", HTTPAdapter(max_retries=retry))
         self.fingerprint = hashlib.sha256(
-            f"{self.url}|{version}|driving|{max_snap_m}|checked-waypoints-v2".encode()
+            f"{self.url}|{version}|driving|{max_snap_m}|checked-waypoints-distance-v3".encode()
         ).hexdigest()
 
     def _get(self, kind, points, params):
@@ -159,7 +169,7 @@ class OSRMRouter:
                 {
                     "sources": "0",
                     "destinations": ";".join(str(i) for i in range(1, len(points))),
-                    "annotations": "duration",
+                    "annotations": "duration,distance",
                     # A strict radius here makes one unsnappable grid point
                     # fail the whole matrix. Validate returned snap distances
                     # individually instead, preserving the same 3 km limit.
@@ -200,8 +210,19 @@ class OSRMRouter:
 
             origin_gap = snap_distance(sources[0])
             target_gaps = [snap_distance(target) for target in targets]
+            distances = payload.get("distances")
+            if distances is not None and (
+                not isinstance(distances, list)
+                or len(distances) != 1
+                or not isinstance(distances[0], list)
+                or len(distances[0]) != len(indices)
+            ):
+                raise RoutingError("Неполная матрица расстояний OSRM")
+            distances = distances[0] if distances is not None else [None] * len(indices)
             rows = []
-            for index, seconds, target_gap in zip(indices, matrix[0], target_gaps):
+            for index, seconds, target_gap, distance in zip(
+                indices, matrix[0], target_gaps, distances
+            ):
                 if seconds is not None and (
                     isinstance(seconds, bool)
                     or not isinstance(seconds, (int, float))
@@ -209,9 +230,19 @@ class OSRMRouter:
                     or seconds < 0
                 ):
                     raise RoutingError("OSRM вернул некорректное время")
+                if distance is not None and (
+                    isinstance(distance, bool)
+                    or not isinstance(distance, (int, float))
+                    or not math.isfinite(distance)
+                    or distance < 0
+                ):
+                    raise RoutingError("OSRM вернул некорректное расстояние")
                 too_far = origin_gap > self.max_snap_m or target_gap > self.max_snap_m
                 value = {
                     "seconds": None if too_far else seconds,
+                    "distance_m": distance
+                    if not too_far and seconds is not None
+                    else None,
                     "state": "off_network"
                     if too_far
                     else ("ok" if seconds is not None else "no_route"),
@@ -366,13 +397,17 @@ class DemoRoadRouter:
             return Travel(None, "no_route"), None, None
         if tuple(origin) == tuple(destination):
             return (
-                Travel(0.0),
+                Travel(0.0, distance_m=0.0),
                 [list(reversed(origin)), list(reversed(destination))],
                 None,
             )
         # Connectors are deliberately modelled, never described as measured road segments.
         total = cost + (gap + start[3]) / (20 / 3.6)
-        return Travel(total), (node, previous, start[2], projected, direct), None
+        return (
+            Travel(total, distance_m=cost * self.speed + gap + start[3]),
+            (node, previous, start[2], projected, direct),
+            None,
+        )
 
     def table(self, origin, destinations):
         return [self._destination(origin, dest)[0] for dest in destinations]

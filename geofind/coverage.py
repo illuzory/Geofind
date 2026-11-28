@@ -113,7 +113,7 @@ def analyze(router, services, sites, grid, thresholds=(4, 6, 8), dispatch_minute
         for i, value in enumerate(values):
             states[i].append(value.state)
             if value.seconds is not None:
-                candidate = (float(value.seconds), sid)
+                candidate = (float(value.seconds), sid, value.distance_m)
                 if winners[i] is None or candidate < winners[i]:
                     winners[i] = candidate
     assignments = []
@@ -125,18 +125,20 @@ def analyze(router, services, sites, grid, thresholds=(4, 6, 8), dispatch_minute
                     "service_id": None,
                     "service": None,
                     "drive_seconds": None,
+                    "distance_m": None,
                     "total_seconds": None,
                     "status": status,
                 }
             )
         else:
-            seconds, sid = winner
+            seconds, sid, distance = winner
             total = seconds + dispatch_minutes * 60
             assignments.append(
                 {
                     "service_id": sid,
                     "service": names[sid],
                     "drive_seconds": seconds,
+                    "distance_m": distance,
                     "total_seconds": total,
                     "status": classify(total, thresholds),
                 }
@@ -180,16 +182,34 @@ def zone_features(grid, assignments):
     return {"type": "FeatureCollection", "features": features}
 
 
-def sla_summary(results):
-    eligible = results[results.sla_eligible] if "sla_eligible" in results else results
-    counted = int((eligible.status == "ok").sum())
-    maximum = eligible.total_seconds.max() if len(eligible) else None
+def sla_summary(results, include_approval=False, *, approval_only=False):
+    if "service_type" in results:
+        approval = results.service_type.eq("approval_required")
+    elif "sla_eligible" in results:
+        approval = ~results.sla_eligible
+    else:
+        approval = pd.Series(False, index=results.index)
+    if approval_only:
+        eligible = results[approval]
+    elif include_approval:
+        eligible = results
+    else:
+        eligible = results[~approval]
+    status = eligible.get("routing_status", eligible.status)
+    counted = int(status.eq("ok").sum())
+    arrival = eligible.total_seconds.dropna()
+    driving = eligible.get("drive_seconds", eligible.total_seconds).dropna()
     return {
         "total": len(results),
         "eligible": len(eligible),
-        "approval_required": len(results) - len(eligible),
+        "excluded": len(results) - len(eligible),
+        "approval_required": int(approval.sum()),
         "within_sla": counted,
+        "over_sla": int(len(arrival)) - counted,
         "percentage": counted / len(eligible) if len(eligible) else None,
-        "maximum_seconds": maximum,
-        "unrouted": int(eligible.total_seconds.isna().sum()),
+        "maximum_seconds": arrival.max() if len(arrival) else None,
+        "min_drive_seconds": driving.min() if len(driving) else None,
+        "mean_drive_seconds": driving.mean() if len(driving) else None,
+        "max_drive_seconds": driving.max() if len(driving) else None,
+        "unrouted": len(eligible) - len(arrival),
     }

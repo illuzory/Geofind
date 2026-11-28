@@ -3290,6 +3290,1279 @@
           ]
         }
       ]
+    },
+    "390af044664926ec11eded70f3d24ee6bad6f5af32c106d32a3313df046f7176": {
+      "checked_at": "2026-11-28T14:25:52.402841+00:00",
+      "query": "Россия, 623856, Свердловская область, г. Ирбит, улица Кирова, д. 29А",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200588342,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 1236572522,
+          "lat": "57.6876504",
+          "lon": "63.0544318",
+          "category": "amenity",
+          "type": "prison",
+          "place_rank": 30,
+          "importance": 6.018387121380968e-05,
+          "addresstype": "amenity",
+          "name": "Следственный изолятор ИСЗ-63/2",
+          "display_name": "Следственный изолятор ИСЗ-63/2, 29А, улица Кирова, Ирбит, городской округ Ирбит, Свердловская область, Уральский федеральный округ, 623856, Россия",
+          "address": {
+            "amenity": "Следственный изолятор ИСЗ-63/2",
+            "house_number": "29А",
+            "road": "улица Кирова",
+            "town": "Ирбит",
+            "county": "городской округ Ирбит",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623856",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.6876004",
+            "57.6877004",
+            "63.0543818",
+            "63.0544818"
+          ]
+        }
+      ]
+    },
+    "93b4581379bda1bca2183a2b8ae345c70d8ec33004bcf29c5d9875a485ed250a": {
+      "checked_at": "2026-11-28T14:25:52.402841+00:00",
+      "query": "Россия, 623851, Свердловская область, г. Ирбит, Советская улица, д. 71",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200777513,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 3495360709,
+          "lat": "57.6699855",
+          "lon": "63.0737240",
+          "category": "shop",
+          "type": "greengrocer",
+          "place_rank": 30,
+          "importance": 6.018387121380968e-05,
+          "addresstype": "shop",
+          "name": "",
+          "display_name": "71, Советская улица, Ирбит, городской округ Ирбит, Свердловская область, Уральский федеральный округ, 623851, Россия",
+          "address": {
+            "house_number": "71",
+            "road": "Советская улица",
+            "town": "Ирбит",
+            "county": "городской округ Ирбит",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623851",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.6699355",
+            "57.6700355",
+            "63.0736740",
+            "63.0737740"
+          ]
+        }
+      ]
+    },
+    "d869fabc5d9d88dc4fcb6404c5823749a66bac46be8511c1207bf8767fd97703": {
+      "checked_at": "2026-11-28T14:25:52.402841+00:00",
+      "query": "Россия, 623850, Свердловская область, г. Ирбит, улица Ленина, д. 15А",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200878326,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 3534281792,
+          "lat": "57.6857331",
+          "lon": "63.0526103",
+          "category": "historic",
+          "type": "memorial",
+          "place_rank": 30,
+          "importance": 6.018387121380968e-05,
+          "addresstype": "historic",
+          "name": "Деревянная крепость-острог",
+          "display_name": "Деревянная крепость-острог, 15А, улица Ленина, Ирбит, городской округ Ирбит, Свердловская область, Уральский федеральный округ, 623850, Россия",
+          "address": {
+            "historic": "Деревянная крепость-острог",
+            "house_number": "15А",
+            "road": "улица Ленина",
+            "town": "Ирбит",
+            "county": "городской округ Ирбит",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623850",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.6856831",
+            "57.6857831",
+            "63.0525603",
+            "63.0526603"
+          ]
+        }
+      ]
+    },
+    "3803dfbd7f7d0068fb37e61ccb440636466c4f1922bc3e336cd1be79bc1a1b44": {
+      "checked_at": "2026-11-28T14:25:54.387137+00:00",
+      "query": "Россия, 623950, Свердловская область, г. Тавда, Средняя улица, д. 28",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 217715625,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 93238882,
+          "lat": "58.0367090",
+          "lon": "65.2626815",
+          "category": "shop",
+          "type": "convenience",
+          "place_rank": 30,
+          "importance": 5.9199664301472765e-05,
+          "addresstype": "shop",
+          "name": "",
+          "display_name": "28, Средняя улица, Еловка, Тавда, Тавдинский муниципальный округ, Свердловская область, Уральский федеральный округ, 623950, Россия",
+          "address": {
+            "house_number": "28",
+            "road": "Средняя улица",
+            "suburb": "Еловка",
+            "town": "Тавда",
+            "county": "Тавдинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623950",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0366756",
+            "58.0367599",
+            "65.2626117",
+            "65.2627615"
+          ]
+        }
+      ]
+    },
+    "9ed2dd6535de4d731dbc49c89ca90edb0f2d069da8a73723e38d8759a095e396": {
+      "checked_at": "2026-11-28T14:25:54.387137+00:00",
+      "query": "Россия, 623950, Свердловская область, г. Тавда, улица Павлика Морозова, д. 6",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 215851525,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 93323544,
+          "lat": "58.0488417",
+          "lon": "65.2660413",
+          "category": "shop",
+          "type": "department_store",
+          "place_rank": 30,
+          "importance": 5.9199664301472765e-05,
+          "addresstype": "shop",
+          "name": "Универсам Центральный",
+          "display_name": "Универсам Центральный, 6, улица Павлика Морозова, Еловка, Тавда, Тавдинский муниципальный округ, Свердловская область, Уральский федеральный округ, 623950, Россия",
+          "address": {
+            "shop": "Универсам Центральный",
+            "house_number": "6",
+            "road": "улица Павлика Морозова",
+            "suburb": "Еловка",
+            "town": "Тавда",
+            "county": "Тавдинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623950",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0487086",
+            "58.0489775",
+            "65.2657444",
+            "65.2663383"
+          ]
+        }
+      ]
+    },
+    "98e1c211577f81f0b14ee042a82faaca9a71e866ae43b0fb494a50fdcab012ec": {
+      "checked_at": "2026-11-28T14:25:54.387137+00:00",
+      "query": "Россия, 623950, Свердловская область, г. Тавда, улица Цикарева, д. 5",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 214951300,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 95359277,
+          "lat": "58.0499739",
+          "lon": "65.2763963",
+          "category": "building",
+          "type": "train_station",
+          "place_rank": 30,
+          "importance": 5.9199664301472765e-05,
+          "addresstype": "building",
+          "name": "Тавда",
+          "display_name": "Тавда, 5, улица Цикарева, Тавда, Тавдинский муниципальный округ, Свердловская область, Уральский федеральный округ, 623950, Россия",
+          "address": {
+            "building": "Тавда",
+            "house_number": "5",
+            "road": "улица Цикарева",
+            "town": "Тавда",
+            "county": "Тавдинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623950",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0498784",
+            "58.0500693",
+            "65.2761305",
+            "65.2766620"
+          ]
+        }
+      ]
+    },
+    "d52d5eb00b772cd3740aa2f367a721f013269d1f46ddf586e7f11ecc5659c4b0": {
+      "checked_at": "2026-11-28T14:25:55.951029+00:00",
+      "query": "Россия, 623910, Свердловская область, г. Туринск, улица Ленина, д. 52А",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199540222,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 4656744179,
+          "lat": "58.0502563",
+          "lon": "63.6944667",
+          "category": "shop",
+          "type": "kiosk",
+          "place_rank": 30,
+          "importance": 0.31461790426364866,
+          "addresstype": "shop",
+          "name": "Роспечать",
+          "display_name": "Роспечать, 52А, улица Ленина, Туринск, Туринский муниципальный округ, Свердловская область, Уральский федеральный округ, 623910, Россия",
+          "address": {
+            "shop": "Роспечать",
+            "house_number": "52А",
+            "road": "улица Ленина",
+            "town": "Туринск",
+            "county": "Туринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623910",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0502063",
+            "58.0503063",
+            "63.6944167",
+            "63.6945167"
+          ]
+        }
+      ]
+    },
+    "e8e38dabd4d51bba41e9a7ee2b26de93f99d0f0f07f0d8c00c68f1e7c3302f99": {
+      "checked_at": "2026-11-28T14:25:55.951029+00:00",
+      "query": "Россия, 623910, Свердловская область, г. Туринск, Загородная улица, д. 148",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 197454529,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 4996681286,
+          "lat": "58.0319514",
+          "lon": "63.6970090",
+          "category": "place",
+          "type": "house",
+          "place_rank": 30,
+          "importance": 5.895857175550496e-05,
+          "addresstype": "place",
+          "name": "",
+          "display_name": "148, Загородная улица, Туринск, Туринский муниципальный округ, Свердловская область, Уральский федеральный округ, 623910, Россия",
+          "address": {
+            "house_number": "148",
+            "road": "Загородная улица",
+            "town": "Туринск",
+            "county": "Туринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623910",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0319014",
+            "58.0320014",
+            "63.6969590",
+            "63.6970590"
+          ]
+        }
+      ]
+    },
+    "faf2ac6b9161a0fd38429a3ce977c411569258a4e80eec68bf215ac1ace33095": {
+      "checked_at": "2026-11-28T14:25:55.951029+00:00",
+      "query": "Россия, 623910, Свердловская область, г. Туринск, улица Путейцев, д. 12",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199620993,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 5204916986,
+          "lat": "58.0404567",
+          "lon": "63.7052453",
+          "category": "amenity",
+          "type": "kindergarten",
+          "place_rank": 30,
+          "importance": 5.895857175550496e-05,
+          "addresstype": "amenity",
+          "name": "Детский сад №8",
+          "display_name": "Детский сад №8, 12, улица Путейцев, Туринск, Туринский муниципальный округ, Свердловская область, Уральский федеральный округ, 623910, Россия",
+          "address": {
+            "amenity": "Детский сад №8",
+            "house_number": "12",
+            "road": "улица Путейцев",
+            "town": "Туринск",
+            "county": "Туринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623910",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.0404067",
+            "58.0405067",
+            "63.7051953",
+            "63.7052953"
+          ]
+        }
+      ]
+    },
+    "cb34bfe3cd1095cfdd9abc3235375049218bc86d802cfd73b173b7fc95e1849a": {
+      "checked_at": "2026-11-28T14:25:57.352798+00:00",
+      "query": "Россия, 623640, Свердловская область, г. Талица, улица Ленина, д. 99",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200349086,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 113567934,
+          "lat": "57.0138198",
+          "lon": "63.7339356",
+          "category": "shop",
+          "type": "baby_goods",
+          "place_rank": 30,
+          "importance": 5.88761730372628e-05,
+          "addresstype": "shop",
+          "name": "",
+          "display_name": "99, улица Ленина, Талица, Талицкий муниципальный округ, Свердловская область, Уральский федеральный округ, 623640, Россия",
+          "address": {
+            "house_number": "99",
+            "road": "улица Ленина",
+            "town": "Талица",
+            "county": "Талицкий муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623640",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.0137417",
+            "57.0138979",
+            "63.7337835",
+            "63.7340878"
+          ]
+        }
+      ]
+    },
+    "0215511e5c8b4ebf4776d9f54d27145cc41b597bc84a6c12cf4bfb7f81b1582f": {
+      "checked_at": "2026-11-28T14:25:57.352798+00:00",
+      "query": "Россия, 623640, Свердловская область, г. Талица, улица Васильева, д. 7",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200383953,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 113567936,
+          "lat": "57.0143522",
+          "lon": "63.7318179",
+          "category": "shop",
+          "type": "pet",
+          "place_rank": 30,
+          "importance": 5.88761730372628e-05,
+          "addresstype": "shop",
+          "name": "Аквариум",
+          "display_name": "Аквариум, 7, улица Васильева, Талица, Талицкий муниципальный округ, Свердловская область, Уральский федеральный округ, 623640, Россия",
+          "address": {
+            "shop": "Аквариум",
+            "house_number": "7",
+            "road": "улица Васильева",
+            "town": "Талица",
+            "county": "Талицкий муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623640",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.0142119",
+            "57.0144924",
+            "63.7315801",
+            "63.7320558"
+          ]
+        }
+      ]
+    },
+    "430c8618a34fbc1cfa9d10cc515d898828a104640788c99e8917e44ec8329095": {
+      "checked_at": "2026-11-28T14:25:57.352798+00:00",
+      "query": "Россия, 623640, Свердловская область, г. Талица, улица Кузнецова, д. 1",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200339528,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 113575265,
+          "lat": "57.0137234",
+          "lon": "63.7374694",
+          "category": "leisure",
+          "type": "fitness_centre",
+          "place_rank": 30,
+          "importance": 5.88761730372628e-05,
+          "addresstype": "leisure",
+          "name": "Гладиатор",
+          "display_name": "Гладиатор, 1, улица Кузнецова, Талица, Талицкий муниципальный округ, Свердловская область, Уральский федеральный округ, 623640, Россия",
+          "address": {
+            "leisure": "Гладиатор",
+            "house_number": "1",
+            "road": "улица Кузнецова",
+            "town": "Талица",
+            "county": "Талицкий муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623640",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "57.0136179",
+            "57.0138863",
+            "63.7370613",
+            "63.7378775"
+          ]
+        }
+      ]
+    },
+    "1fff2977ae2aeb607823303bae1a0d33c6a1efe791a1a8d0500f02f5174ce121": {
+      "checked_at": "2026-11-28T14:25:59.337378+00:00",
+      "query": "Россия, 624800, Свердловская область, г. Сухой Лог, улица Кирова, д. 7В",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 201136001,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 40730113,
+          "lat": "56.9057469",
+          "lon": "62.0333485",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.895399404893595e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "7В, улица Кирова, Быковский, Сухой Лог, муниципальный округ Сухой Лог, Свердловская область, Уральский федеральный округ, 624800, Россия",
+          "address": {
+            "house_number": "7В",
+            "road": "улица Кирова",
+            "suburb": "Быковский",
+            "town": "Сухой Лог",
+            "county": "муниципальный округ Сухой Лог",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624800",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.9055183",
+            "56.9059700",
+            "62.0330928",
+            "62.0336002"
+          ]
+        }
+      ]
+    },
+    "ce6b6e018ca1ae7ed2c417c759f8d8d5a2f1147ac3863f8298e1bde266149b38": {
+      "checked_at": "2026-11-28T14:25:59.337378+00:00",
+      "query": "Россия, 624800, Свердловская область, г. Сухой Лог, Юбилейная улица, д. 4А",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200661284,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 41130390,
+          "lat": "56.9035380",
+          "lon": "62.0335855",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.895399404893595e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "4А, Юбилейная улица, Зауралье, Риковский, Сухой Лог, муниципальный округ Сухой Лог, Свердловская область, Уральский федеральный округ, 624800, Россия",
+          "address": {
+            "house_number": "4А",
+            "road": "Юбилейная улица",
+            "neighbourhood": "Зауралье",
+            "suburb": "Риковский",
+            "town": "Сухой Лог",
+            "county": "муниципальный округ Сухой Лог",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624800",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.9032369",
+            "56.9038599",
+            "62.0332742",
+            "62.0339125"
+          ]
+        }
+      ]
+    },
+    "30e9ee73957e41a5ba5f8a392a548ee8aa70ee4efe7c1bd37f67554326668d40": {
+      "checked_at": "2026-11-28T14:25:59.337378+00:00",
+      "query": "Россия, 624800, Свердловская область, г. Сухой Лог, улица Горького, д. 12",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200960703,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 41382567,
+          "lat": "56.9012483",
+          "lon": "62.0292075",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.895399404893595e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "12, улица Горького, Быковский, Сухой Лог, муниципальный округ Сухой Лог, Свердловская область, Уральский федеральный округ, 624800, Россия",
+          "address": {
+            "house_number": "12",
+            "road": "улица Горького",
+            "suburb": "Быковский",
+            "town": "Сухой Лог",
+            "county": "муниципальный округ Сухой Лог",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624800",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.9009286",
+            "56.9015680",
+            "62.0288825",
+            "62.0295324"
+          ]
+        }
+      ]
+    },
+    "22ca225e44f1153b77d2515045d426e375ba3b8ea27fdfdc05e30f0aa32f92fd": {
+      "checked_at": "2026-11-28T14:26:01.234888+00:00",
+      "query": "Россия, 623530, Свердловская область, г. Богданович, улица Свердлова, д. 1",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200738679,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 38608421,
+          "lat": "56.7720217",
+          "lon": "62.0556875",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.934615091168105e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "1, улица Свердлова, Башаринский, Богданович, муниципальный округ Богданович, Свердловская область, Уральский федеральный округ, 623530, Россия",
+          "address": {
+            "house_number": "1",
+            "road": "улица Свердлова",
+            "suburb": "Башаринский",
+            "town": "Богданович",
+            "county": "муниципальный округ Богданович",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623530",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.7718488",
+            "56.7721869",
+            "62.0553807",
+            "62.0560233"
+          ]
+        }
+      ]
+    },
+    "9ede33fed52ff03b53cd0fb330b61157eb889701bf703e4e6395e5264ce57f39": {
+      "checked_at": "2026-11-28T14:26:01.234888+00:00",
+      "query": "Россия, 623530, Свердловская область, г. Богданович, Советская улица, д. 3",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 201056616,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 38608428,
+          "lat": "56.7728201",
+          "lon": "62.0571919",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.934615091168105e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "3, Советская улица, Башаринский, Богданович, муниципальный округ Богданович, Свердловская область, Уральский федеральный округ, 623530, Россия",
+          "address": {
+            "house_number": "3",
+            "road": "Советская улица",
+            "suburb": "Башаринский",
+            "town": "Богданович",
+            "county": "муниципальный округ Богданович",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623530",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.7726331",
+            "56.7730171",
+            "62.0569305",
+            "62.0576398"
+          ]
+        }
+      ]
+    },
+    "ef1dc302e3655f3d6f993d839e457375a8de1df5ee3a5f86e8bd3d2c7a8eae9d": {
+      "checked_at": "2026-11-28T14:26:01.234888+00:00",
+      "query": "Россия, 623530, Свердловская область, г. Богданович, улица Ленина, д. 2",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200776765,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 44164843,
+          "lat": "56.7766118",
+          "lon": "62.0544155",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.934615091168105e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "2, улица Ленина, Башаринский, Богданович, муниципальный округ Богданович, Свердловская область, Уральский федеральный округ, 623530, Россия",
+          "address": {
+            "house_number": "2",
+            "road": "улица Ленина",
+            "suburb": "Башаринский",
+            "town": "Богданович",
+            "county": "муниципальный округ Богданович",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "623530",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.7765114",
+            "56.7768461",
+            "62.0538426",
+            "62.0545459"
+          ]
+        }
+      ]
+    },
+    "d5c8cb0ca860f3c79b706c315273a63dfc1f93b7a57b2cd6e856a3ceb92649d5": {
+      "checked_at": "2026-11-28T14:26:03.264714+00:00",
+      "query": "Россия, 624860, Свердловская область, г. Камышлов, улица Гагарина, д. 24",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200839872,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 67864904,
+          "lat": "56.8447350",
+          "lon": "62.7144817",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.981002517734062e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "24, улица Гагарина, Камышлов, Свердловская область, Уральский федеральный округ, 624860, Россия",
+          "address": {
+            "house_number": "24",
+            "road": "улица Гагарина",
+            "town": "Камышлов",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624860",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.8445072",
+            "56.8449628",
+            "62.7141264",
+            "62.7148370"
+          ]
+        }
+      ]
+    },
+    "3b68626fe39a334994bebb16163dd8899d081db4b0da94f0323653a47baff604": {
+      "checked_at": "2026-11-28T14:26:03.264714+00:00",
+      "query": "Россия, 624860, Свердловская область, г. Камышлов, улица Максима Горького, д. 11",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199185342,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 67864925,
+          "lat": "56.8382496",
+          "lon": "62.7146527",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.981002517734062e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "11, улица Максима Горького, Камышлов, Свердловская область, Уральский федеральный округ, 624860, Россия",
+          "address": {
+            "house_number": "11",
+            "road": "улица Максима Горького",
+            "town": "Камышлов",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624860",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.8377669",
+            "56.8387323",
+            "62.7140215",
+            "62.7152838"
+          ]
+        }
+      ]
+    },
+    "9a1081a020cc9f7b26bedb4a79574e96b5f499d075d5ef90852f63e07178a1b9": {
+      "checked_at": "2026-11-28T14:26:03.264714+00:00",
+      "query": "Россия, 624860, Свердловская область, г. Камышлов, Советская улица, д. 22",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199184664,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 67868629,
+          "lat": "56.8411330",
+          "lon": "62.7173155",
+          "category": "building",
+          "type": "yes",
+          "place_rank": 30,
+          "importance": 5.981002517734062e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "22, Советская улица, Камышлов, Свердловская область, Уральский федеральный округ, 624860, Россия",
+          "address": {
+            "house_number": "22",
+            "road": "Советская улица",
+            "town": "Камышлов",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624860",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "56.8408413",
+            "56.8414247",
+            "62.7168766",
+            "62.7177544"
+          ]
+        }
+      ]
+    },
+    "5c77d3ffc5f53aa14d1dad2c37e1d1046cf54b2cd92e5a09327caf43fa884d8b": {
+      "checked_at": "2026-11-28T14:26:04.795052+00:00",
+      "query": "Россия, 624300, Свердловская область, г. Кушва, улица Луначарского, д. 18",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199770522,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 37230582,
+          "lat": "58.2787239",
+          "lon": "59.7710279",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.954604409852777e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "18, улица Луначарского, Дачный, Кушва, Кушвинский муниципальный округ, Свердловская область, Уральский федеральный округ, 624300, Россия",
+          "address": {
+            "house_number": "18",
+            "road": "улица Луначарского",
+            "suburb": "Дачный",
+            "town": "Кушва",
+            "county": "Кушвинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624300",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.2784238",
+            "58.2793713",
+            "59.7705631",
+            "59.7717361"
+          ]
+        }
+      ]
+    },
+    "341d31dcfc7effa074ffeb0862f7f738aff2bc75fb2407a54bae6efc33942282": {
+      "checked_at": "2026-11-28T14:26:04.795052+00:00",
+      "query": "Россия, 624300, Свердловская область, г. Кушва, улица Союзов, д. 16",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 198843858,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 37230591,
+          "lat": "58.2792542",
+          "lon": "59.7752136",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.954604409852777e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "16, улица Союзов, Дачный, Кушва, Кушвинский муниципальный округ, Свердловская область, Уральский федеральный округ, 624300, Россия",
+          "address": {
+            "house_number": "16",
+            "road": "улица Союзов",
+            "suburb": "Дачный",
+            "town": "Кушва",
+            "county": "Кушвинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624300",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.2787733",
+            "58.2797351",
+            "59.7745702",
+            "59.7758571"
+          ]
+        }
+      ]
+    },
+    "216ab5551bf8645dbba922baee54ff024965d0c198801a6c0f85077c5cc38808": {
+      "checked_at": "2026-11-28T14:26:04.795052+00:00",
+      "query": "Россия, 624300, Свердловская область, г. Кушва, улица Республики, д. 2",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199758167,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 37230596,
+          "lat": "58.2800608",
+          "lon": "59.7763539",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.954604409852777e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "2, улица Республики, Дачный, Кушва, Кушвинский муниципальный округ, Свердловская область, Уральский федеральный округ, 624300, Россия",
+          "address": {
+            "house_number": "2",
+            "road": "улица Республики",
+            "suburb": "Дачный",
+            "town": "Кушва",
+            "county": "Кушвинский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624300",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.2795779",
+            "58.2805436",
+            "59.7756813",
+            "59.7770265"
+          ]
+        }
+      ]
+    },
+    "3b3860e01ee9daf72d025dc98ab57484b1f969030a8acf439e9da5eb5ac39a11": {
+      "checked_at": "2026-11-28T14:26:06.247235+00:00",
+      "query": "Россия, 624357, Свердловская область, г. Качканар, улица Свердлова, д. 41",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199773623,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 100110649,
+          "lat": "58.6965239",
+          "lon": "59.4679896",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.9492637521889337e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "41, улица Свердлова, 10-й микрорайон, Качканар, Качканарский муниципальный округ, Свердловская область, Уральский федеральный округ, 624357, Россия",
+          "address": {
+            "house_number": "41",
+            "road": "улица Свердлова",
+            "neighbourhood": "10-й микрорайон",
+            "town": "Качканар",
+            "county": "Качканарский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624357",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6962212",
+            "58.6968265",
+            "59.4677604",
+            "59.4682188"
+          ]
+        }
+      ]
+    },
+    "7dfdebbd52d83ab35b8f35361456460cef4f6ede61db20fb46fc8eede164eea3": {
+      "checked_at": "2026-11-28T14:26:06.247235+00:00",
+      "query": "Россия, 624351, Свердловская область, г. Качканар, Горная улица, д. 58",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199656717,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 100110700,
+          "lat": "58.6879262",
+          "lon": "59.4864707",
+          "category": "building",
+          "type": "retail",
+          "place_rank": 30,
+          "importance": 5.9492637521889337e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "58, Горная улица, 12-й микрорайон, Качканар, Качканарский муниципальный округ, Свердловская область, Уральский федеральный округ, 624351, Россия",
+          "address": {
+            "house_number": "58",
+            "road": "Горная улица",
+            "neighbourhood": "12-й микрорайон",
+            "town": "Качканар",
+            "county": "Качканарский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624351",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6877696",
+            "58.6880613",
+            "59.4861788",
+            "59.4867671"
+          ]
+        }
+      ]
+    },
+    "317a404209095ea89b67404ed0a4334e2f5b5163330822a5744501e56ce4c761": {
+      "checked_at": "2026-11-28T14:26:06.247235+00:00",
+      "query": "Россия, 624351, Свердловская область, г. Качканар, улица Гикалова, д. 8",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 199869010,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 100110706,
+          "lat": "58.6900184",
+          "lon": "59.4839997",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 5.9492637521889337e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "8, улица Гикалова, 12-й микрорайон, Качканар, Качканарский муниципальный округ, Свердловская область, Уральский федеральный округ, 624351, Россия",
+          "address": {
+            "house_number": "8",
+            "road": "улица Гикалова",
+            "neighbourhood": "12-й микрорайон",
+            "town": "Качканар",
+            "county": "Качканарский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624351",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6895817",
+            "58.6904551",
+            "59.4838405",
+            "59.4841588"
+          ]
+        }
+      ]
+    },
+    "85d7b8e0e322af3ececf42ef6cac5fb114ccb580b17702c3d79e5d80785019c2": {
+      "checked_at": "2026-11-28T14:26:08.294500+00:00",
+      "query": "Россия, 624222, Свердловская область, г. Нижняя Тура, улица Машиностроителей, д. 19",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200399814,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 291647716,
+          "lat": "58.6337586",
+          "lon": "59.8546357",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 6.003891050579107e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "19, улица Машиностроителей, Нижняя Тура, Нижнетуринский муниципальный округ, Свердловская область, Уральский федеральный округ, 624222, Россия",
+          "address": {
+            "house_number": "19",
+            "road": "улица Машиностроителей",
+            "town": "Нижняя Тура",
+            "county": "Нижнетуринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624222",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6335643",
+            "58.6339640",
+            "59.8534897",
+            "59.8557601"
+          ]
+        }
+      ]
+    },
+    "b5f690d5b8d72a7df24bc527d272808abfe4dade3b9889cde8f09be46a7c9132": {
+      "checked_at": "2026-11-28T14:26:08.294500+00:00",
+      "query": "Россия, 624222, Свердловская область, г. Нижняя Тура, улица 40 лет Октября, д. 36",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200609772,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 291657274,
+          "lat": "58.6299473",
+          "lon": "59.8513323",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.003891050579107e-05,
+          "addresstype": "tourism",
+          "name": "Центральная",
+          "display_name": "Центральная, 36, улица 40 лет Октября, Нижняя Тура, Нижнетуринский муниципальный округ, Свердловская область, Уральский федеральный округ, 624222, Россия",
+          "address": {
+            "tourism": "Центральная",
+            "house_number": "36",
+            "road": "улица 40 лет Октября",
+            "town": "Нижняя Тура",
+            "county": "Нижнетуринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624222",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6297643",
+            "58.6301303",
+            "59.8511392",
+            "59.8515255"
+          ]
+        }
+      ]
+    },
+    "d4857d488ef40fffe287b4b014eb6af1a2285775256f720e51c6198eae636216": {
+      "checked_at": "2026-11-28T14:26:08.294500+00:00",
+      "query": "Россия, 624222, Свердловская область, г. Нижняя Тура, улица Скорынина, д. 11",
+      "source": "https://nominatim.openstreetmap.org/lookup",
+      "candidates": [
+        {
+          "place_id": 200149117,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 342804460,
+          "lat": "58.6199966",
+          "lon": "59.8525894",
+          "category": "building",
+          "type": "apartments",
+          "place_rank": 30,
+          "importance": 6.003891050579107e-05,
+          "addresstype": "building",
+          "name": "",
+          "display_name": "11, улица Скорынина, Нижняя Тура, Нижнетуринский муниципальный округ, Свердловская область, Уральский федеральный округ, 624222, Россия",
+          "address": {
+            "house_number": "11",
+            "road": "улица Скорынина",
+            "town": "Нижняя Тура",
+            "county": "Нижнетуринский муниципальный округ",
+            "state": "Свердловская область",
+            "ISO3166-2-lvl4": "RU-SVE",
+            "region": "Уральский федеральный округ",
+            "postcode": "624222",
+            "country": "Россия",
+            "country_code": "ru"
+          },
+          "boundingbox": [
+            "58.6196127",
+            "58.6203804",
+            "59.8520320",
+            "59.8531468"
+          ]
+        }
+      ]
     }
+  },
+  "mvp04_sites": {
+    "irbit": [
+      "390af044664926ec11eded70f3d24ee6bad6f5af32c106d32a3313df046f7176",
+      "93b4581379bda1bca2183a2b8ae345c70d8ec33004bcf29c5d9875a485ed250a",
+      "d869fabc5d9d88dc4fcb6404c5823749a66bac46be8511c1207bf8767fd97703"
+    ],
+    "tavda": [
+      "3803dfbd7f7d0068fb37e61ccb440636466c4f1922bc3e336cd1be79bc1a1b44",
+      "9ed2dd6535de4d731dbc49c89ca90edb0f2d069da8a73723e38d8759a095e396",
+      "98e1c211577f81f0b14ee042a82faaca9a71e866ae43b0fb494a50fdcab012ec"
+    ],
+    "turinsk": [
+      "d52d5eb00b772cd3740aa2f367a721f013269d1f46ddf586e7f11ecc5659c4b0",
+      "e8e38dabd4d51bba41e9a7ee2b26de93f99d0f0f07f0d8c00c68f1e7c3302f99",
+      "faf2ac6b9161a0fd38429a3ce977c411569258a4e80eec68bf215ac1ace33095"
+    ],
+    "talitsa": [
+      "cb34bfe3cd1095cfdd9abc3235375049218bc86d802cfd73b173b7fc95e1849a",
+      "0215511e5c8b4ebf4776d9f54d27145cc41b597bc84a6c12cf4bfb7f81b1582f",
+      "430c8618a34fbc1cfa9d10cc515d898828a104640788c99e8917e44ec8329095"
+    ],
+    "sukhoy-log": [
+      "1fff2977ae2aeb607823303bae1a0d33c6a1efe791a1a8d0500f02f5174ce121",
+      "ce6b6e018ca1ae7ed2c417c759f8d8d5a2f1147ac3863f8298e1bde266149b38",
+      "30e9ee73957e41a5ba5f8a392a548ee8aa70ee4efe7c1bd37f67554326668d40"
+    ],
+    "bogdanovich": [
+      "22ca225e44f1153b77d2515045d426e375ba3b8ea27fdfdc05e30f0aa32f92fd",
+      "9ede33fed52ff03b53cd0fb330b61157eb889701bf703e4e6395e5264ce57f39",
+      "ef1dc302e3655f3d6f993d839e457375a8de1df5ee3a5f86e8bd3d2c7a8eae9d"
+    ],
+    "kamyshlov": [
+      "d5c8cb0ca860f3c79b706c315273a63dfc1f93b7a57b2cd6e856a3ceb92649d5",
+      "3b68626fe39a334994bebb16163dd8899d081db4b0da94f0323653a47baff604",
+      "9a1081a020cc9f7b26bedb4a79574e96b5f499d075d5ef90852f63e07178a1b9"
+    ],
+    "kushva": [
+      "5c77d3ffc5f53aa14d1dad2c37e1d1046cf54b2cd92e5a09327caf43fa884d8b",
+      "341d31dcfc7effa074ffeb0862f7f738aff2bc75fb2407a54bae6efc33942282",
+      "216ab5551bf8645dbba922baee54ff024965d0c198801a6c0f85077c5cc38808"
+    ],
+    "kachkanar": [
+      "3b3860e01ee9daf72d025dc98ab57484b1f969030a8acf439e9da5eb5ac39a11",
+      "7dfdebbd52d83ab35b8f35361456460cef4f6ede61db20fb46fc8eede164eea3",
+      "317a404209095ea89b67404ed0a4334e2f5b5163330822a5744501e56ce4c761"
+    ],
+    "nizhnyaya-tura": [
+      "85d7b8e0e322af3ececf42ef6cac5fb114ccb580b17702c3d79e5d80785019c2",
+      "b5f690d5b8d72a7df24bc527d272808abfe4dade3b9889cde8f09be46a7c9132",
+      "d4857d488ef40fffe287b4b014eb6af1a2285775256f720e51c6198eae636216"
+    ]
   }
 }
