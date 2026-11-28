@@ -269,7 +269,7 @@ def browser_flow(base, services, calls, executable, output):
             "button", name="Восстановить выбранную версию", exact=True
         ).click()
         expect(metric("Оборудование в регионе")).to_have_text("152", timeout=30000)
-        fresh = browser.new_context()
+        fresh = browser.new_context(viewport={"width": 1536, "height": 1500})
         fresh.on("request", request_receiver)
         observer = fresh.new_page()
         observer.goto(base, wait_until="networkidle")
@@ -285,6 +285,7 @@ def browser_flow(base, services, calls, executable, output):
         )
         assert not unexpected, unexpected
         assert not errors, errors
+        expect(observer.get_by_role("button", name="Stop", exact=True)).to_be_hidden()
         mode_picker = observer.get_by_role("combobox", name="Расчёт времени")
         mode_picker.click()
         observer.get_by_role("option", name="Демо · дорожная модель").click()
@@ -294,9 +295,9 @@ def browser_flow(base, services, calls, executable, output):
         expect(
             observer.get_by_test_id("stMetric").filter(has_text="В SLA").first
         ).to_be_visible()
-        observer.set_viewport_size({"width": 1536, "height": 1500})
         main_map = observer.locator('iframe[title="Карта площадок и зон доезда"]')
         expect(main_map.content_frame.locator(".city-label")).to_have_count(25)
+        expect(observer.get_by_role("button", name="Stop", exact=True)).to_be_hidden()
         observer.screenshot(path=output / "dashboard.png")
         main_map.screenshot(path=output / "coverage-map.png")
         observer.get_by_text(
